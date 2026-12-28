@@ -5,7 +5,7 @@ Producer and rapper building AI and automation tools for music, video and resear
 | Project | What it does |
 |---|---|
 | [winston-fontaine](https://github.com/mgwmadeit/winston-fontaine) | Production pipeline for an AI influencer |
-| [beatdrop](https://github.com/mgwmadeit/beatdrop) | Finds duplicate beats by sound, Shazam-style |
+| [the-flood](https://github.com/mgwmadeit/the-flood) | Finds duplicate beats by sound, Shazam-style |
 | [auto-edit](https://github.com/mgwmadeit/auto-edit) | Raw talking video to captioned vertical reel |
 | [trading-strategy-lab](https://github.com/mgwmadeit/trading-strategy-lab) | 42,000+ strategy tests, checked against luck |
 | [coloring-book-builder](https://github.com/mgwmadeit/coloring-book-builder) | AI line art to print-ready books |
